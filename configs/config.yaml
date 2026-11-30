@@ -1,0 +1,51 @@
+# Fixed experimental settings (Milestone 2 Table 3, as run in Milestone 4).
+# main.py takes these as command-line defaults; this file documents them in one place.
+
+data:
+  source: "USPSTF Final Recommendation Statements (current + archived versions)"
+  events: 30            # 15 changed (S), 15 reaffirmed (R)
+  items: {S: 28, R: 30, O: 15, A: 15}
+  text_extracted: "Recommendation Summary table, verbatim"
+
+split:
+  unit: "revision event"
+  dev_fraction: 0.15
+  seed: 7919
+
+decoding:
+  primary: {temperature: 0.0, seed: 0, max_tokens: 300}
+  robustness: {temperature: 0.7, seeds: [1, 2, 3], subset_fraction: 0.20, prompt_arm: "P0"}
+
+chunking:
+  max_words: 200
+  sensitivity_check_words: 120   # S and R items, P0 conditions
+
+quantization: "4-bit (Ollama default tags)"
+
+models:
+  generators_and_judges:
+    - qwen2.5:7b-instruct
+    - mistral:7b-instruct
+    - olmo2:7b-1124-instruct-q4_K_M
+
+prompts:
+  arms: ["P0", "P1", "P2"]
+  metadata_conditions: [false, true]
+  orders: ["newer_first", "older_first"]   # S and R items only
+  reference_conditions: ["closed_book", "current_only"]
+
+judging:
+  primary_fallback: "key_fact_markers"
+  model_judges: "cross-family (the two models not from the generator's family)"
+  ensemble: "agreed model-judge label, else key-fact label"
+  human_validation: {sample: 60, plan: {S: 24, R: 12, O: 12, A: 12}, pass_kappa: 0.70}
+
+analysis:
+  bootstrap_resamples: 2000
+  cluster_column: "revision_event_id"
+  alpha: 0.05
+  holm_family: ["H1", "H2", "H3a", "H3b"]
+  guardrail: "P1/P2 must not raise false-conflict rate on R items by more than 5 points"
+
+hardware:
+  used: "Google Colab, single GPU (L4 or T4), Ollama with OLLAMA_NUM_PARALLEL=4"

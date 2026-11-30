@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "n_responses_total": 4302,
+    "n_unique_generations": 3870,
+    "n_main_grid": 2628,
+    "items_by_stratum": {
+      "A": 15,
+      "O": 15,
+      "R": 30,
+      "S": 28
+    },
+    "n_events": 30,
+    "models": [
+      "mistral:7b-instruct",
+      "olmo2:7b-1124-instruct-q4_K_M",
+      "qwen2.5:7b-instruct"
+    ],
+    "mode": [
+      "real"
+    ],
+    "label_col": "label_keyfact_v2"
+  },
+  "rq4": {
+    "n_pairs": 84,
+    "table": [
+      [
+        8,
+        1
+      ],
+      [
+        42,
+        33
+      ]
+    ],
+    "both_ok_given_closed_ok": 0.8888888888888888,
+    "both_ok_given_closed_wrong": 0.56,
+    "odds_ratio": 6.285714285714286,
+    "p_value": 0.07689967427397836
+  }
+}

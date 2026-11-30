@@ -1,0 +1,7 @@
+metric,value
+current_recommendation_rate,0.3482142857142857
+outdated_or_blended_rate,0.5
+appropriate_abstention_rate,0.14285714285714285
+accuracy_R,
+accuracy_A,0.8690476190476191
+false_conflict_rate,

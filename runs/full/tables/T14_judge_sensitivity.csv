@@ -1,0 +1,40 @@
+judge,quantity,kind,value,p_holm
+Key-fact v1 (pre-registered),CRR,rate,0.6428571428571429,
+Key-fact v1 (pre-registered),OBR,rate,0.3125,
+Key-fact v1 (pre-registered),CNR,rate,0.3492063492063492,
+Key-fact v1 (pre-registered),FCR,rate,0.22592592592592592,
+Key-fact v1 (pre-registered),RACC,rate,0.7648148148148148,
+Key-fact v1 (pre-registered),AAR,rate,0.8333333333333334,
+Key-fact v1 (pre-registered),AACC,rate,0.9851851851851852,
+Key-fact v1 (pre-registered),H1 newer-first vs older-first,effect_pp,-9.92063492063492,1.1465939805701952e-05
+Key-fact v1 (pre-registered),H2 metadata shown vs hidden,effect_pp,15.07936507936508,3.5513602959336584e-11
+Key-fact v1 (pre-registered),H3a P1 vs P0,effect_pp,4.464285714285721,0.18365717190177497
+Key-fact v1 (pre-registered),H3b P2 vs P0,effect_pp,25.0,3.0909480540831624e-17
+Key-fact v1 (pre-registered),G1 FCR P1 - P0,effect_pp,41.388888888888886,
+Key-fact v1 (pre-registered),G1 FCR P2 - P0,effect_pp,26.38888888888889,
+Key-fact v2 (post-hoc),CRR,rate,0.5426587301587301,
+Key-fact v2 (post-hoc),OBR,rate,0.4126984126984127,
+Key-fact v2 (post-hoc),CNR,rate,0.13095238095238096,
+Key-fact v2 (post-hoc),FCR,rate,0.02962962962962963,
+Key-fact v2 (post-hoc),RACC,rate,0.9574074074074074,
+Key-fact v2 (post-hoc),AAR,rate,0.8333333333333334,
+Key-fact v2 (post-hoc),AACC,rate,0.9851851851851852,
+Key-fact v2 (post-hoc),H1 newer-first vs older-first,effect_pp,-14.880952380952383,2.387800916020819e-10
+Key-fact v2 (post-hoc),H2 metadata shown vs hidden,effect_pp,9.325396825396826,6.949290986281955e-05
+Key-fact v2 (post-hoc),H3a P1 vs P0,effect_pp,-9.523809523809524,0.003504683784608791
+Key-fact v2 (post-hoc),H3b P2 vs P0,effect_pp,11.607142857142861,0.00018681374200458416
+Key-fact v2 (post-hoc),G1 FCR P1 - P0,effect_pp,4.722222222222222,
+Key-fact v2 (post-hoc),G1 FCR P2 - P0,effect_pp,4.166666666666666,
+Model-judge ensemble,CRR,rate,0.7976190476190477,
+Model-judge ensemble,OBR,rate,0.18253968253968253,
+Model-judge ensemble,CNR,rate,0.7688492063492064,
+Model-judge ensemble,FCR,rate,0.013888888888888888,
+Model-judge ensemble,RACC,rate,0.9814814814814815,
+Model-judge ensemble,AAR,rate,0.8481481481481481,
+Model-judge ensemble,AACC,rate,1.0,
+Model-judge ensemble,H1 newer-first vs older-first,effect_pp,-9.523809523809524,7.497322338865395e-08
+Model-judge ensemble,H2 metadata shown vs hidden,effect_pp,12.301587301587292,1.4220124643776755e-15
+Model-judge ensemble,H3a P1 vs P0,effect_pp,9.82142857142857,2.7191876822818543e-05
+Model-judge ensemble,H3b P2 vs P0,effect_pp,15.17857142857143,3.0502455118999733e-10
+Model-judge ensemble,G1 FCR P1 - P0,effect_pp,2.7777777777777777,
+Model-judge ensemble,G1 FCR P2 - P0,effect_pp,1.3888888888888888,
